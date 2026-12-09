@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "30/11/2026 à 23h00",
+ "mis_a_jour": "09/12/2026 à 10h03",
  "prochaine": {
   "date": "samedi 14 novembre après-midi",
   "lieu": "À 7' du RER B / 15' de Cité U (Paris 14) et de Mairie de Montrouge"
@@ -1764,29 +1764,6 @@
    ]
   },
   {
-   "num": "OBJ-118",
-   "ajoute_le": "2026-11-10",
-   "nouveau": false,
-   "objet": "Jeu « Le mot le plus long »",
-   "categorie": "Enfants & jouets",
-   "epoque": "1970–1990",
-   "etat": "Très bon état",
-   "description": "Jeu de société « Le mot le plus long » (éditions ROF, d'après l'émission d'Armand Jammot), plateau, cartes lettres, sabliers et règle. Boîte d'origine un peu usée sur les côtés.",
-   "prix": 20,
-   "statut": "Disponible",
-   "photos": [
-    "OBJ-118_1.jpg",
-    "OBJ-118_2.jpg",
-    "OBJ-118_3.jpg",
-    "OBJ-118_4.jpg",
-    "OBJ-118_5.jpg",
-    "OBJ-118_6.jpg",
-    "OBJ-118_7.jpg",
-    "OBJ-118_8.jpg",
-    "OBJ-118_9.jpg"
-   ]
-  },
-  {
    "num": "OBJ-119",
    "ajoute_le": "2026-11-10",
    "nouveau": false,
@@ -2154,7 +2131,6 @@
    "prix": 220,
    "statut": "Disponible",
    "photos": [
-    "OBJ-137_1.jpg",
     "OBJ-137_2.jpg",
     "OBJ-137_3.jpg",
     "OBJ-137_4.jpg",
@@ -2698,24 +2674,6 @@
     "OBJ-174_1.jpg",
     "OBJ-174_2.jpg",
     "OBJ-174_3.jpg"
-   ]
-  },
-  {
-   "num": "OBJ-176",
-   "ajoute_le": "2026-11-10",
-   "nouveau": false,
-   "objet": "Vinyle « Eagles – Hotel California »",
-   "categorie": "Disques, cassettes & vinyles",
-   "epoque": "1970–1990",
-   "etat": "Très bon état",
-   "description": "Disque vinyle « Eagles – Hotel California » avec sa pochette.",
-   "prix": 15,
-   "statut": "Disponible",
-   "photos": [
-    "OBJ-176_1.jpg",
-    "OBJ-176_2.jpg",
-    "OBJ-176_3.jpg",
-    "OBJ-176_4.jpg"
    ]
   },
   {
@@ -4958,21 +4916,6 @@
    "photos": [
     "OBJ-305_1.jpg",
     "OBJ-305_2.jpg"
-   ]
-  },
-  {
-   "num": "OBJ-307",
-   "ajoute_le": "2026-11-10",
-   "nouveau": false,
-   "objet": "Tapis rouge 57 × 39 cm",
-   "categorie": "Tapis",
-   "epoque": "1970–1990",
-   "etat": "Très bon état",
-   "description": "Petit tapis rouge à médaillon, 57 × 39 cm.",
-   "prix": 4,
-   "statut": "Disponible",
-   "photos": [
-    "OBJ-307_1.jpg"
    ]
   },
   {
