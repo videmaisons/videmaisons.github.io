@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "10/12/2026 à 09h11",
+ "mis_a_jour": "13/12/2026 à 18h38",
  "prochaine": {
   "date": "samedi 14 novembre après-midi",
   "lieu": "À 7' du RER B / 15' de Cité U (Paris 14) et de Mairie de Montrouge"
@@ -2120,27 +2120,6 @@
    ]
   },
   {
-   "num": "OBJ-137",
-   "ajoute_le": "2026-11-10",
-   "nouveau": false,
-   "objet": "Grande armoire 4 portes dont 2 miroirs",
-   "categorie": "Mobilier",
-   "epoque": "1970–1990",
-   "etat": "Très bon état",
-   "description": "Grande armoire en bois exotique vernis à quatre portes dont deux à miroir, penderie et étagères. Environ 2 m de large. Démontage & transport non inclus. A récupérer sur Gentilly.",
-   "prix": 220,
-   "statut": "Disponible",
-   "photos": [
-    "OBJ-137_2.jpg",
-    "OBJ-137_3.jpg",
-    "OBJ-137_4.jpg",
-    "OBJ-137_5.jpg",
-    "OBJ-137_6.jpg",
-    "OBJ-137_7.jpg",
-    "OBJ-137_8.jpg"
-   ]
-  },
-  {
    "num": "OBJ-139",
    "ajoute_le": "2026-11-10",
    "nouveau": false,
@@ -2832,12 +2811,7 @@
    "prix": 1,
    "statut": "Disponible",
    "photos": [
-    "OBJ-185_1.jpg",
-    "OBJ-185_2.jpg",
-    "OBJ-185_3.jpg",
-    "OBJ-185_4.jpg",
-    "OBJ-185_5.jpg",
-    "OBJ-185_6.jpg"
+    "OBJ-185_1.jpg"
    ]
   },
   {
@@ -3099,26 +3073,6 @@
     "OBJ-197_11.jpg",
     "OBJ-197_12.jpg",
     "OBJ-197_13.jpg"
-   ]
-  },
-  {
-   "num": "OBJ-198",
-   "ajoute_le": "2026-11-10",
-   "nouveau": false,
-   "objet": "Lot de 6 cuillères vintage",
-   "categorie": "Collection",
-   "epoque": "1970–1990",
-   "etat": "Très bon état",
-   "description": "Six petites cuillères souvenir de Hollande.",
-   "prix": 15,
-   "statut": "Disponible",
-   "photos": [
-    "OBJ-198_1.jpg",
-    "OBJ-198_2.jpg",
-    "OBJ-198_3.jpg",
-    "OBJ-198_4.jpg",
-    "OBJ-198_5.jpg",
-    "OBJ-198_6.jpg"
    ]
   },
   {
@@ -4983,27 +4937,7 @@
    "photos": [
     "OBJ-311_1.jpg",
     "OBJ-311_2.jpg",
-    "OBJ-311_3.jpg",
-    "OBJ-311_4.jpg",
-    "OBJ-311_5.jpg",
-    "OBJ-311_6.jpg"
-   ]
-  },
-  {
-   "num": "OBJ-312",
-   "ajoute_le": "2026-11-10",
-   "nouveau": false,
-   "objet": "Poupée folklorique robe orange et coiffe en dentelle",
-   "categorie": "Enfants & jouets",
-   "epoque": "1970–1990",
-   "etat": "Très bon état",
-   "description": "Poupée en costume régional, robe orange et grande coiffe en tulle.",
-   "prix": 4,
-   "statut": "Disponible",
-   "photos": [
-    "OBJ-312_1.jpg",
-    "OBJ-312_2.jpg",
-    "OBJ-312_3.jpg"
+    "OBJ-311_3.jpg"
    ]
   },
   {
@@ -5071,23 +5005,6 @@
     "OBJ-316_1.jpg",
     "OBJ-316_2.jpg",
     "OBJ-316_3.jpg"
-   ]
-  },
-  {
-   "num": "OBJ-317",
-   "ajoute_le": "2026-11-10",
-   "nouveau": false,
-   "objet": "Poupée folklorique robe rose et dentelle noire",
-   "categorie": "Enfants & jouets",
-   "epoque": "1970–1990",
-   "etat": "Très bon état",
-   "description": "Poupée en costume traditionnel, robe rose, tablier en dentelle noire, chapeau de paille.",
-   "prix": 4,
-   "statut": "Disponible",
-   "photos": [
-    "OBJ-317_1.jpg",
-    "OBJ-317_2.jpg",
-    "OBJ-317_3.jpg"
    ]
   },
   {
@@ -6908,7 +6825,7 @@
   {
    "num": "OBJ-424",
    "ajoute_le": "2026-11-12",
-   "nouveau": true,
+   "nouveau": false,
    "objet": "Grand broc de porteur d'eau en cuivre et laiton",
    "categorie": "Décoration",
    "epoque": "Avant 1970",
@@ -6930,7 +6847,7 @@
   {
    "num": "OBJ-425",
    "ajoute_le": "2026-11-12",
-   "nouveau": true,
+   "nouveau": false,
    "objet": "Porte-parapluie en cuivre massif martelé",
    "categorie": "Décoration",
    "epoque": "1970–1990",
@@ -6954,7 +6871,7 @@
   {
    "num": "OBJ-426",
    "ajoute_le": "2026-11-12",
-   "nouveau": true,
+   "nouveau": false,
    "objet": "Boîte à cigares Longchamp SEITA aux chevaux",
    "categorie": "Collection",
    "epoque": "1970–1990",
@@ -6971,7 +6888,7 @@
   {
    "num": "OBJ-427",
    "ajoute_le": "2026-11-12",
-   "nouveau": true,
+   "nouveau": false,
    "objet": "Pot en cuivre ciselé",
    "categorie": "Décoration",
    "epoque": "1970–1990",
@@ -6991,7 +6908,7 @@
   {
    "num": "OBJ-428",
    "ajoute_le": "2026-11-12",
-   "nouveau": true,
+   "nouveau": false,
    "objet": "Coupe-papier en laiton doré 26 cm",
    "categorie": "Divers",
    "epoque": "1970–1990",
@@ -7011,7 +6928,7 @@
   {
    "num": "OBJ-430",
    "ajoute_le": "2026-11-12",
-   "nouveau": true,
+   "nouveau": false,
    "objet": "Lampe de détresse vintage",
    "categorie": "Outillage & jardin",
    "epoque": "1970–1990",
@@ -7035,7 +6952,7 @@
   {
    "num": "OBJ-431",
    "ajoute_le": "2026-11-12",
-   "nouveau": true,
+   "nouveau": false,
    "objet": "Contes et légendes de Grimm, texte intégral illustré",
    "categorie": "Livres",
    "epoque": "Après 1990",
@@ -7058,7 +6975,7 @@
   {
    "num": "OBJ-432",
    "ajoute_le": "2026-11-12",
-   "nouveau": true,
+   "nouveau": false,
    "objet": "Boîte de compas Staedtler Mars Techniset",
    "categorie": "Divers",
    "epoque": "1970–1990",
@@ -7079,7 +6996,7 @@
   {
    "num": "OBJ-433",
    "ajoute_le": "2026-11-12",
-   "nouveau": true,
+   "nouveau": false,
    "objet": "Nappe blanc cassé 180 × 245 avec serviettes",
    "categorie": "Nappes & linge de maison",
    "epoque": "Après 1990",
@@ -7098,7 +7015,7 @@
   {
    "num": "OBJ-434",
    "ajoute_le": "2026-11-12",
-   "nouveau": true,
+   "nouveau": false,
    "objet": "Lot de 18 livres « Pays et gens de France »",
    "categorie": "Livres",
    "epoque": "1970–1990",
@@ -7122,7 +7039,7 @@
   {
    "num": "OBJ-435",
    "ajoute_le": "2026-11-12",
-   "nouveau": true,
+   "nouveau": false,
    "objet": "2 grandes tasses « Moi » et « Toi » avec soucoupes",
    "categorie": "Vaisselle & cuisine",
    "epoque": "1970–1990",
@@ -7147,7 +7064,7 @@
   {
    "num": "OBJ-436",
    "ajoute_le": "2026-11-12",
-   "nouveau": true,
+   "nouveau": false,
    "objet": "Lot de linge de lit Dorma neuf à fleurs",
    "categorie": "Nappes & linge de maison",
    "epoque": "Après 1990",
@@ -7174,7 +7091,7 @@
   {
    "num": "OBJ-437",
    "ajoute_le": "2026-11-12",
-   "nouveau": true,
+   "nouveau": false,
    "objet": "2 taies d'oreiller neuves 65 × 65 à fleurs",
    "categorie": "Nappes & linge de maison",
    "epoque": "1970–1990",
@@ -7191,7 +7108,7 @@
   {
    "num": "OBJ-439",
    "ajoute_le": "2026-11-12",
-   "nouveau": true,
+   "nouveau": false,
    "objet": "Plateau marocain en laiton ciselé",
    "categorie": "Décoration",
    "epoque": "Après 1990",
@@ -7208,7 +7125,7 @@
   {
    "num": "OBJ-441",
    "ajoute_le": "2026-11-12",
-   "nouveau": true,
+   "nouveau": false,
    "objet": "Magnétophone à cassettes Radiola années 60",
    "categorie": "Électronique",
    "epoque": "Avant 1970",
@@ -7228,7 +7145,7 @@
   {
    "num": "OBJ-442",
    "ajoute_le": "2026-11-12",
-   "nouveau": true,
+   "nouveau": false,
    "objet": "Jumelles pliantes « Sports Glass » rouges",
    "categorie": "Divers",
    "epoque": "Avant 1970",
@@ -7249,7 +7166,7 @@
   {
    "num": "OBJ-443",
    "ajoute_le": "2026-11-12",
-   "nouveau": true,
+   "nouveau": false,
    "objet": "Magnétoscope Sharp (à réparer)",
    "categorie": "Électronique",
    "epoque": "Après 1990",
@@ -7265,7 +7182,7 @@
   {
    "num": "OBJ-445",
    "ajoute_le": "2026-11-12",
-   "nouveau": true,
+   "nouveau": false,
    "objet": "Petit couteau en nacre à la cigogne (Plombières)",
    "categorie": "Collection",
    "epoque": "Avant 1970",
